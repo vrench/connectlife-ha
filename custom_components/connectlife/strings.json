@@ -2080,6 +2080,12 @@
       "cancel": {
         "name": "Cancel"
       },
+      "horizontal_swing_on": {
+        "name": "Horizontal swing on"
+      },
+      "horizontal_swing_off": {
+        "name": "Horizontal swing off"
+      },
       "light_off": {
         "name": "Light off"
       },

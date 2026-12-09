@@ -13,6 +13,14 @@ buttons:
   icon: mdi:lightbulb-off
   write:
     t_dimmer: 0
+- key: horizontal_swing_on
+  icon: mdi:arrow-left-right
+  write:
+    t_left_right: 1
+- key: horizontal_swing_off
+  icon: mdi:arrow-left-right
+  write:
+    t_left_right: 0
 climate:
   presets:
     - t_eco: 1
